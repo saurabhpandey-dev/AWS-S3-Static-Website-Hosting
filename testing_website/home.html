@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chai &amp; Code — Local Brews &amp; Quiet Desks</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="#" class="brand">Tapri &amp; Testing</a>
+      <nav>
+        <a href="#menu">Menu</a>
+        <a href="#hours">Timings</a>
+        <a href="#contact">Ping Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Adrak chai, fast Wi-Fi, and no loud music.</h1>
+        <p>A small corner cafe built for people who just want to read, code, or finish their work in peace.</p>
+        <button id="checkSeatBtn" class="btn">Check desk availability</button>
+        <p id="seatStatus" class="status-msg"></p>
+      </div>
+    </section>
+
+    <section id="menu" class="container section">
+      <h2>Today's Menu</h2>
+      <div class="menu-grid">
+        <div class="menu-item">
+          <h3>Cutting Adrak Chai</h3>
+          <p>Strong Assam tea crushed with fresh ginger and cardamom.</p>
+          <span class="price">?25</span>
+        </div>
+        <div class="menu-item">
+          <h3>Bun Maska</h3>
+          <p>Toasted sweet bun with a generous layer of salted butter.</p>
+          <span class="price">?45</span>
+        </div>
+        <div class="menu-item">
+          <h3>Cold Coffee</h3>
+          <p>Classic thick blend, not too sweet.</p>
+          <span class="price">?90</span>
+        </div>
+        <div class="menu-item">
+          <h3>Cheese Maggi</h3>
+          <p>Midnight coder staple, available all day.</p>
+          <span class="price">?70</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="hours" class="container section alt-box">
+      <h2>Timings &amp; Location</h2>
+      <p><strong>Open:</strong> Tuesday to Sunday, 9:00 AM – 10:30 PM (Mondays closed for cleaning)</p>
+      <p><strong>Address:</strong> Katto ka Sahar, MIRZAPUR</p>
+    </section>
+
+    <section id="contact" class="container section">
+      <h2>Reserve a Corner</h2>
+      <form id="bookingForm" class="booking-form">
+        <input type="text" id="guestName" placeholder="Your name" required>
+        <input type="number" id="guestCount" placeholder="People (1–4)" min="1" max="4" required>
+        <button type="submit" class="btn">Hold a spot</button>
+      </form>
+      <p id="formMessage" class="status-msg"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Tapri &amp; Testing &copy; 2026 — Hosted on Amazon S3</p>
+      <p>Developed by Saurabh G. Pandey using Gemini for testing</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
