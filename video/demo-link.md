@@ -19,7 +19,7 @@ This video demonstrates my hands-on practice with Amazon S3, including bucket cr
 ### Video Link
 
 YouTube Video URL: https://youtu.be/yc5EApXw54k
-Linkedin Video URL: 
+Linkedin Video URL: https://lnkd.in/p/dYTeCY26
 
 ### Project Status
 
